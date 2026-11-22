@@ -7,7 +7,9 @@
         mc:Ignorable="d"
         Title="Snake" Height="489" Width="816"
         ResizeMode="CanMinimize"
-        WindowStartupLocation="CenterScreen">
+        WindowStartupLocation="CenterScreen"
+        KeyUp="EventKeyUp"
+        Closing="QuitApplication">
     <Grid>
         <Frame x:Name="frame" NavigationUIVisibility="Hidden"/>
     </Grid>
